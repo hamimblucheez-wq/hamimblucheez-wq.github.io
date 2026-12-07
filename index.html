@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md. Shariful Islam (Hamim) | Motion Graphics Designer &amp; Video Editor</title>
+<meta name="description" content="Portfolio of Md. Shariful Islam (Hamim), Motion Graphics Designer & Video Editor in Dhaka with 10+ years of experience.">
+<meta property="og:title" content="Md. Shariful Islam (Hamim) | Motion Graphics Designer & Video Editor">
+<meta property="og:description" content="10+ years in motion graphics, video editing and animation. Watch the 2026 showreel.">
+<meta property="og:image" content="assets/hamim.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2315b8b0'/><path d='M38 28 L74 50 L38 72 Z' fill='%230a0d12'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0d12; --bg2:#10151c; --card:#141a23; --line:#222b37;
+  --text:#e9eef4; --muted:#8a97a8; --accent:#15b8b0; --accent2:#0e7c86;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:110px 0}
+.eyebrow{color:var(--accent);font-size:.8rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;margin-bottom:12px}
+h2{font-size:clamp(2rem,4vw,2.8rem);font-weight:700;line-height:1.15;margin-bottom:48px}
+h2 span{color:var(--accent)}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+nav.scrolled{background:rgba(10,13,18,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.02em}
+.logo b{color:var(--accent)}
+.links{display:flex;gap:30px;font-size:.9rem;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:50px;font-weight:600;font-size:.92rem;transition:.25s}
+.btn-main{background:var(--accent);color:#06100f}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(21,184,176,.35)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.menu{display:none;background:none;border:0;color:var(--text);font-size:1.6rem;cursor:pointer}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 30%,rgba(21,184,176,.18),transparent 45%),radial-gradient(circle at 10% 90%,rgba(14,124,134,.15),transparent 40%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:60px;align-items:center;position:relative}
+.hello{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid var(--line);border-radius:50px;font-size:.82rem;color:var(--muted);margin-bottom:26px}
+.dot{width:8px;height:8px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.2)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.3rem);font-weight:800;line-height:1.08;margin-bottom:18px}
+.hero h1 .grad{background:linear-gradient(90deg,var(--accent),#7fe7df);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--muted);margin-bottom:34px;min-height:1.6em}
+.role b{color:var(--text);font-weight:500}
+.cursor{display:inline-block;width:2px;height:1.1em;background:var(--accent);vertical-align:-3px;margin-left:3px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:flex;gap:44px;margin-top:54px}
+.stats div strong{display:block;font-size:2.2rem;font-weight:700;line-height:1}
+.stats div strong i{color:var(--accent);font-style:normal}
+.stats div span{font-size:.82rem;color:var(--muted)}
+.photo{position:relative;justify-self:center}
+.photo .frame{width:min(340px,80vw);aspect-ratio:273/346;border-radius:28px;overflow:hidden;border:1px solid var(--line);position:relative;z-index:1;animation:float 6s ease-in-out infinite}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:2px solid var(--accent);border-radius:30px;opacity:.5}
+.badge{position:absolute;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:.8rem;display:flex;gap:10px;align-items:center;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+.badge em{font-style:normal;font-size:1.3rem}
+.badge.b1{left:-60px;bottom:60px;animation:float 5s ease-in-out infinite .5s}
+.badge.b2{right:-40px;top:40px;animation:float 5.5s ease-in-out infinite 1s}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* reel */
+#showreel{background:var(--bg2)}
+.reel-grid{display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:start}
+.player{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#000;position:relative}
+.player.wide{aspect-ratio:16/9}
+.player.tall{aspect-ratio:9/16}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cap{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:.85rem;color:var(--muted)}
+.cap b{color:var(--text);font-weight:600}
+.tag{font-size:.72rem;padding:4px 10px;border-radius:50px;background:rgba(21,184,176,.12);color:var(--accent);font-weight:600}
+.more{margin-top:34px;text-align:center}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px}
+.about-grid p{color:var(--muted);font-size:1.05rem;margin-bottom:18px}
+.about-grid p strong{color:var(--text);font-weight:500}
+.info{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.info h3{font-size:1rem;margin-bottom:18px;color:var(--accent);font-weight:600}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:.9rem}
+.info dt{color:var(--muted)}
+
+/* experience */
+#experience{background:var(--bg2)}
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--line))}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 28px;margin-bottom:20px;transition:.25s}
+.job:hover{border-color:var(--accent);transform:translateX(6px)}
+.job::before{content:"";position:absolute;left:-34px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job.now::before{background:var(--accent)}
+.job-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.job h3{font-size:1.12rem;font-weight:600}
+.when{font-size:.8rem;color:var(--accent);font-weight:500;white-space:nowrap}
+.job .co{font-weight:500}
+.job .meta{color:var(--muted);font-size:.85rem}
+
+/* brands */
+.brands{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.brand{background:var(--card);border:1px solid var(--line);border-radius:16px;height:110px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem;color:var(--muted);transition:.25s;text-align:center;padding:10px}
+.brand:hover{color:var(--text);border-color:var(--accent);transform:translateY(-4px)}
+
+/* skills */
+#skills{background:var(--bg2)}
+.skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px}
+.panel h3{font-size:1.1rem;margin-bottom:24px}
+.bar{margin-bottom:18px}
+.bar-top{display:flex;justify-content:space-between;font-size:.88rem;margin-bottom:7px}
+.bar-top span:last-child{color:var(--muted)}
+.track{height:7px;background:var(--line);border-radius:10px;overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:10px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.chip{padding:8px 16px;border:1px solid var(--line);border-radius:50px;font-size:.85rem}
+
+/* education */
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.edu{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.edu .yr{color:var(--accent);font-weight:700;font-size:1.4rem}
+.edu h3{font-size:1.02rem;margin:6px 0 8px}
+.edu p{color:var(--muted);font-size:.86rem}
+.sub{font-size:1.2rem;font-weight:600;margin:50px 0 22px}
+
+/* contact */
+#contact{background:var(--bg2)}
+.contact-box{background:linear-gradient(135deg,var(--accent2),#0b3f4a);border-radius:28px;padding:60px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contact-box h2{margin-bottom:14px}
+.contact-box h2 span{color:#7fe7df}
+.contact-box p{color:#cfe9ea}
+.c-list{display:grid;gap:14px}
+.c-item{display:flex;gap:14px;align-items:center;background:rgba(0,0,0,.22);border-radius:14px;padding:14px 18px;font-size:.92rem;transition:.2s}
+a.c-item:hover{background:rgba(0,0,0,.38)}
+.c-item em{font-style:normal;font-size:1.2rem;width:26px;text-align:center}
+footer{padding:34px 0;text-align:center;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+  .hero .wrap,.about-grid,.skill-grid,.contact-box{grid-template-columns:1fr}
+  .photo{order:-1}
+  .badge.b1{left:-10px}.badge.b2{right:-10px}
+  .reel-grid{grid-template-columns:1fr}
+  .player.tall{max-width:320px;margin:0 auto}
+  .brands{grid-template-columns:repeat(3,1fr)}
+  .edu-grid{grid-template-columns:1fr}
+  .links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{padding:16px 24px;border-top:1px solid var(--line)}
+  .menu{display:block}
+  nav .btn{display:none}
+  .contact-box{padding:36px 26px}
+  section{padding:80px 0}
+}
+@media(max-width:520px){.stats{gap:26px}.brands{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#home" class="logo">Hamim<b>.</b></a>
+    <div class="links" id="links">
+      <a href="#showreel">Showreel</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="assets/Hamim_CV.pdf" class="btn btn-ghost" download>Download CV</a>
+    <button class="menu" id="menu" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <div class="hello"><span class="dot"></span> Based in Dhaka, Bangladesh</div>
+      <h1>Md. Shariful Islam<br><span class="grad">(Hamim)</span></h1>
+      <p class="role"><b id="typed"></b><span class="cursor"></span></p>
+      <div class="cta">
+        <a href="#showreel" class="btn btn-main">&#9654; Watch Showreel</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="stats">
+        <div><strong>10<i>+</i></strong><span>Years Experience</span></div>
+        <div><strong>7</strong><span>Companies</span></div>
+        <div><strong>6<i>+</i></strong><span>Major Brands</span></div>
+      </div>
+    </div>
+    <div class="photo">
+      <div class="frame"><img src="assets/hamim.jpg" alt="Md. Shariful Islam (Hamim)"></div>
+      <div class="badge b1"><em>&#127916;</em><div><b>Motion Graphics</b><br><span style="color:var(--muted)">2D &amp; 3D Animation</span></div></div>
+      <div class="badge b2"><em>&#9986;&#65039;</em><div><b>Video Editor</b><br><span style="color:var(--muted)">Since 2014</span></div></div>
+    </div>
+  </div>
+</header>
+
+<section id="showreel">
+  <div class="wrap">
+    <p class="eyebrow reveal">Showreel 2026</p>
+    <h2 class="reveal">Selected work in <span>motion</span></h2>
+    <div class="reel-grid">
+      <div class="reveal">
+        <div class="player wide"><iframe src="https://drive.google.com/file/d/1ecM6IZS49UkX5tVS229PImkEHEHl2QYB/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Hamim Portfolio Showreel 16:9"></iframe></div>
+        <div class="cap"><b>Motion Graphics Showreel</b><span class="tag">16:9</span></div>
+      </div>
+      <div class="reveal">
+        <div class="player tall"><iframe src="https://drive.google.com/file/d/1dAlbbXEa6cpioDs7b8cdxkBMpAXpD9JO/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Hamim Portfolio Showreel 9:16"></iframe></div>
+        <div class="cap"><b>Social / Reels Showreel</b><span class="tag">9:16</span></div>
+      </div>
+    </div>
+    <div class="more reveal">
+      <a href="https://drive.google.com/drive/folders/1MO249sfukYX4fUEI7gQjkiU5KbeF7_pG" target="_blank" rel="noopener" class="btn btn-ghost">Open full portfolio folder &#8599;</a>
+      <a href="https://www.behance.net/hamimanima8b03" target="_blank" rel="noopener" class="btn btn-ghost">Behance &#8599;</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <p class="eyebrow reveal">About Me</p>
+    <h2 class="reveal">Turning ideas into <span>moving stories</span></h2>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I have been working as a <strong>Graphics Designer, Motion Graphics Designer, Video Editor &amp; Animator since 2014</strong>.</p>
+        <p>Looking for a Graphics Design Specialist position at a suitable organization that offers better benefits and a good work environment. I bring a <strong>10-year successful track record in digital media design &amp; animation</strong> to provide the company's clients with excellent graphical solutions.</p>
+        <p>My work covers brand videos, social media content, 2D/3D animation, whiteboard animation and GIF animation for brands like Shikho, Blucheez, Sbarro, Krispy Kreme, Myth and Top Ten Mart.</p>
+      </div>
+      <div class="info reveal">
+        <h3>Personal Information</h3>
+        <dl>
+          <dt>Father's Name</dt><dd>Md. Shafiqul Islam</dd>
+          <dt>Mother's Name</dt><dd>Delara Begum</dd>
+          <dt>Date of Birth</dt><dd>February 15, 1986</dd>
+          <dt>Gender</dt><dd>Male</dd>
+          <dt>Marital Status</dt><dd>Married</dd>
+          <dt>Nationality</dt><dd>Bangladeshi</dd>
+          <dt>Religion</dt><dd>Islam</dd>
+          <dt>Address</dt><dd>75, Borobagh, Mirpur-02, Mirpur, Dhaka-1216</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <p class="eyebrow reveal">Work Experience</p>
+    <h2 class="reveal">10 years, <span>7 companies</span></h2>
+    <div class="timeline">
+      <div class="job now reveal"><div class="job-top"><h3>Video &amp; Motion Graphics Designer</h3><span class="when">Apr 2026 – Present</span></div><div class="co">Accord Tech Solutions</div><div class="meta">Mirpur, Dhaka · Department: Content</div></div>
+      <div class="job reveal"><div class="job-top"><h3>Video &amp; Motion Graphics Designer</h3><span class="when">May 2024 – Mar 2026</span></div><div class="co">CodersTrust Bangladesh</div><div class="meta">Banani, Dhaka · Department: Digital Marketing</div></div>
+      <div class="job reveal"><div class="job-top"><h3>Motion Graphics Animator</h3><span class="when">Sep 2022 – May 2024</span></div><div class="co">Blucheez</div><div class="meta">Banani, Dhaka · Department: Digital Marketing</div></div>
+      <div class="job reveal"><div class="job-top"><h3>Motion Graphics Animator</h3><span class="when">Feb 2021 – Aug 2022</span></div><div class="co">Shikho</div><div class="meta">Gulshan-2, Dhaka · Department: Production</div></div>
+      <div class="job reveal"><div class="job-top"><h3>Sr. Executive – Creative Visualizer</h3><span class="when">Jun 2019 – Feb 2021</span></div><div class="co">Aman Group of Companies Ltd</div><div class="meta">Gulshan-2, Dhaka · Department: Digital Marketing</div></div>
+      <div class="job reveal"><div class="job-top"><h3>Digital Content Specialist</h3><span class="when">Mar 2017 – May 2019</span></div><div class="co">Khan Bahadur Group</div><div class="meta">Gulshan-2, Dhaka · Department: Group Marketing</div></div>
+      <div class="job reveal"><div class="job-top"><h3>Digital Content Editor</h3><span class="when">Mar 2014 – Mar 2017</span></div><div class="co">Tradeshi Ltd C/O Simura Group</div><div class="meta">Banani DOHS, Dhaka · Department: Graphics, Video, Animation &amp; Multimedia</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="brands">
+  <div class="wrap">
+    <p class="eyebrow reveal">Brand Portfolio</p>
+    <h2 class="reveal">Brands I've <span>worked with</span></h2>
+    <div class="brands reveal">
+      <div class="brand">Shikho</div>
+      <div class="brand">Blucheez</div>
+      <div class="brand">Sbarro</div>
+      <div class="brand">Krispy Kreme</div>
+      <div class="brand">Myth</div>
+      <div class="brand">Top Ten Mart</div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow reveal">Skills</p>
+    <h2 class="reveal">Tools of the <span>craft</span></h2>
+    <div class="skill-grid">
+      <div class="panel reveal">
+        <h3>Computer Skills</h3>
+        <div class="bar" data-v="95"><div class="bar-top"><span>Graphic Design</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="95"><div class="bar-top"><span>Motion Graphic Animation</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="97"><div class="bar-top"><span>GIF Animation</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="95"><div class="bar-top"><span>Whiteboard Animation</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="80"><div class="bar-top"><span>2D Animation</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="78"><div class="bar-top"><span>3D Animation</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="95"><div class="bar-top"><span>Video Editing</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <h3 style="margin-top:34px">Typing Skills</h3>
+        <div class="bar" data-v="85"><div class="bar-top"><span>Bangla</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="90"><div class="bar-top"><span>English</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+      </div>
+      <div class="panel reveal">
+        <h3>Software Skills</h3>
+        <div class="bar" data-v="95"><div class="bar-top"><span>Adobe After Effects</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="95"><div class="bar-top"><span>Adobe Premiere Pro</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="95"><div class="bar-top"><span>Adobe Photoshop</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="90"><div class="bar-top"><span>Adobe Illustrator</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="95"><div class="bar-top"><span>3ds Max</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="85"><div class="bar-top"><span>Edius</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="85"><div class="bar-top"><span>VideoScribe</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="40"><div class="bar-top"><span>Maya</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="40"><div class="bar-top"><span>MotionBuilder</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" data-v="30"><div class="bar-top"><span>Adobe InDesign</span><span></span></div><div class="track"><div class="fill"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <p class="eyebrow reveal">Education &amp; Training</p>
+    <h2 class="reveal">Where I <span>learned</span></h2>
+    <div class="edu-grid">
+      <div class="edu reveal"><div class="yr">2012</div><h3>BSc (Hons) in Computer Science</h3><p>National University<br>Result: 2.89 out of 4.00</p></div>
+      <div class="edu reveal"><div class="yr">2002</div><h3>HSC / Equivalent</h3><p>Major: Science<br>Result: 1st Division</p></div>
+      <div class="edu reveal"><div class="yr">2000</div><h3>SSC / Equivalent</h3><p>Major: Science<br>Result: 1st Division</p></div>
+    </div>
+    <p class="sub reveal">Training</p>
+    <div class="edu-grid">
+      <div class="edu reveal"><div class="yr">2012</div><h3>Diploma: 3D Animation &amp; Multimedia</h3><p>BIBMT · Duration: 1 Year<br>Topics: 3D Animation, Video Editing, Graphics Design</p></div>
+      <div class="edu reveal"><div class="yr">2007</div><h3>Video Editing Course</h3><p>Wizard · Duration: 6 Months</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <div>
+        <p class="eyebrow" style="color:#7fe7df">Contact</p>
+        <h2>Let's make something <span>move</span>.</h2>
+        <p>Open to full-time roles and freelance projects in motion graphics, video editing and animation.</p>
+        <div class="cta" style="margin-top:26px"><a href="assets/Hamim_CV.pdf" class="btn btn-main" style="background:#fff" download>&#8595; Download CV</a></div>
+      </div>
+      <div class="c-list">
+        <a class="c-item" href="mailto:hamimanimator@gmail.com"><em>&#9993;&#65039;</em>hamimanimator@gmail.com</a>
+        <a class="c-item" href="tel:+8801911915126"><em>&#128222;</em>01911915126</a>
+        <a class="c-item" href="tel:+8801303613793"><em>&#128241;</em>01303613793</a>
+        <a class="c-item" href="https://www.behance.net/hamimanima8b03" target="_blank" rel="noopener"><em>&#127912;</em>behance.net/hamimanima8b03</a>
+        <div class="c-item"><em>&#128205;</em>75 Borobag, Mirpur-2, Dhaka-1216</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Md. Shariful Islam (Hamim) · Motion Graphics Designer &amp; Video Editor</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30));
+const links=document.getElementById('links');
+document.getElementById('menu').onclick=()=>links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
+
+const roles=['Motion Graphics Designer','Video Editor','2D & 3D Animator','Graphics Designer'];
+let r=0,c=0,del=false;const t=document.getElementById('typed');
+(function type(){const w=roles[r];t.textContent=w.slice(0,c);
+  if(!del&&c<w.length){c++;setTimeout(type,70)}
+  else if(!del){del=true;setTimeout(type,1600)}
+  else if(c>0){c--;setTimeout(type,35)}
+  else{del=false;r=(r+1)%roles.length;setTimeout(type,300)}})();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('.bar').forEach(b=>{b.querySelector('.fill').style.width=b.dataset.v+'%';b.querySelector('.bar-top span:last-child').textContent=b.dataset.v+'%'});
+  io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
